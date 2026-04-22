@@ -1,0 +1,46 @@
+19:35:33.640 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường First Name]
+19:35:33.729 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:35:33.826 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường Last Name]
+19:35:33.896 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:35:34.019 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường Email]
+19:35:34.092 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:35:34.163 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường Telephone]
+19:35:34.256 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:35:34.322 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường Password]
+19:35:34.385 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:35:34.452 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường Confirm Password]
+19:35:34.512 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:35:34.591 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím SPACE tại Newsletter]
+19:35:34.672 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:35:34.756 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:35:34.837 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím SPACE tại Privacy Policy]
+19:35:34.919 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:35:36.143 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím ENTER tại Nút Continue]
+19:35:36.203 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã lấy được text từ [Thông báo đăng ký thành công!] là: 'Your Account Has Been Created!'
+19:35:36.203 [main] INFO  testCases.register.RegisterPositiveTest - Đang xác thực ER-1: Expected message..
+19:35:36.204 [main] INFO  testCases.register.RegisterPositiveTest - ***** Kết thúc TC_RF_012_registerByKeyboardKeys *****
+19:36:13.863 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml"
+19:36:14.207 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml
+
+19:36:18.133 [main] INFO  testCases.register.RegisterPositiveTest - ***** Bắt đầu TC_RF_012_registerByKeyboardKeys *****
+19:36:18.392 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [My Account]
+19:36:18.906 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Register]
+19:36:19.111 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã click vào [Ô First Name]
+19:36:19.257 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường First Name]
+19:36:19.327 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:36:19.420 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường Last Name]
+19:36:19.490 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:36:19.617 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường Email]
+19:36:19.709 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:36:19.804 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường Telephone]
+19:36:19.875 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:36:19.941 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường Password]
+19:36:19.999 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:36:20.058 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Trường Confirm Password]
+19:36:20.110 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:36:20.183 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím SPACE tại Newsletter]
+19:36:20.259 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:36:20.331 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]
+19:36:20.397 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím SPACE tại Privacy Policy]
+19:36:20.465 [main] INFO  pageObjects.AccountRegistrationPage - Keyboard Action: Thành công [Phím TAB]

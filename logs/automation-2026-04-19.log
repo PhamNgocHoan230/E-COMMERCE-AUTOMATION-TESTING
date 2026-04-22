@@ -1,0 +1,44 @@
+18:30:49.467 [main] INFO  pageObjects.LoginPage - Thành công: Đã lấy được thuộc tính [type] từ [Trường Password] là: 'password'
+18:30:49.534 [main] INFO  pageObjects.LoginPage - Thành công: Đã click vào [Nút đăng nhập]
+18:30:51.329 [main] INFO  pageObjects.LoginPage - Thành công: Đã lấy được thuộc tính [type] từ [Trường Password] là: 'password'
+18:30:51.344 [main] INFO  pageObjects.LoginPage - Thành công: Đã lấy được thuộc tính [outerHTML] từ [Trường password] là: '<input type="password" name="password" value="test@123" placeholder="Password" id="input-password" class="form-control">'
+18:46:03.964 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml"
+18:46:04.204 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml
+
+18:46:07.676 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [My Account]
+18:46:07.915 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Login]
+18:46:07.915 [main] INFO  testCases.login.LoginSecurityTest - ***** Bắt đầu TC_LF_013_PasswordVisibilityToggled *****
+18:46:08.025 [main] INFO  pageObjects.LoginPage - Thành công: Đã nhập giá trị 'test@123' vào [Ô Password]
+18:46:08.053 [main] INFO  pageObjects.LoginPage - Thành công: Đã lấy được thuộc tính [type] từ [Trường Password] là: 'password'
+18:46:08.055 [main] INFO  testCases.login.LoginSecurityTest - ***** Kết thúc TC_LF_013_PasswordVisibilityToggled *****
+18:46:08.562 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [My Account]
+18:46:08.798 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Login]
+18:46:08.799 [main] INFO  testCases.login.LoginSecurityTest - ***** Bắt đầu TC_LF_015_PasswordNotVisibleInPageSource *****
+18:46:08.876 [main] INFO  pageObjects.LoginPage - Thành công: Đã nhập giá trị 'test@123' vào [Ô Password]
+18:46:08.893 [main] INFO  pageObjects.LoginPage - Thành công: Đã lấy được thuộc tính [type] từ [Trường Password] là: 'password'
+18:46:08.975 [main] INFO  pageObjects.LoginPage - Thành công: Đã click vào [Nút đăng nhập]
+18:46:10.910 [main] INFO  pageObjects.LoginPage - Thành công: Đã lấy được thuộc tính [type] từ [Trường Password] là: 'password'
+18:46:10.942 [main] INFO  pageObjects.LoginPage - Thành công: Đã lấy được thuộc tính [outerHTML] từ [Trường password] là: '<input type="password" name="password" value="test@123" placeholder="Password" id="input-password" class="form-control">'
+18:46:11.653 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [My Account]
+18:46:11.965 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Login]
+18:46:11.966 [main] INFO  testCases.login.LoginSecurityTest - ***** Bắt đầu TC_LF_018_LoginSessionTimeout *****
+18:46:12.065 [main] INFO  pageObjects.LoginPage - Thành công: Đã nhập giá trị 'phamngochoan@gmail.com' vào [Ô Email]
+18:46:12.148 [main] INFO  pageObjects.LoginPage - Thành công: Đã nhập giá trị 'test@123' vào [Ô Password]
+18:46:12.223 [main] INFO  pageObjects.LoginPage - Thành công: Đã click vào [Nút đăng nhập]
+18:46:13.388 [main] INFO  pageObjects.MyAccountPage - Kiểm tra trạng thái hiển thị của [My Account]: Đang hiển thị.true
+18:46:13.719 [main] INFO  pageObjects.LoginPage - Kiểm tra trạng thái hiển thị của [Phần tử mặc định của trang login]: Đang hiển thị.true
+18:46:13.719 [main] INFO  testCases.login.LoginSecurityTest - ***** Kết thúc TC_LF_018_LoginSessionTimeout *****
+19:32:11.314 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml"
+19:32:11.554 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml
+
+19:32:17.036 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [My Account]
+19:32:17.281 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Login]
+19:32:17.284 [main] INFO  testCases.login.LoginSystemTest - ***** Bắt đầu TC_LF_017_LoginClosingBrowserWithoutLoggingOut *****
+19:32:17.400 [main] INFO  pageObjects.LoginPage - Thành công: Đã nhập giá trị 'phamngochoan@gmail.com' vào [Ô Email]
+19:32:17.485 [main] INFO  pageObjects.LoginPage - Thành công: Đã nhập giá trị 'test@123' vào [Ô Password]
+19:32:18.536 [main] INFO  pageObjects.LoginPage - Thành công: Đã click vào [Nút đăng nhập]
+19:32:18.569 [main] INFO  pageObjects.MyAccountPage - Kiểm tra trạng thái hiển thị của [My Account]: Đang hiển thị.true
+19:32:31.628 [main] INFO  pageObjects.MyAccountPage - Lỗi: Phần tử [My Account] không hiển thị
+23:40:24.103 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml"

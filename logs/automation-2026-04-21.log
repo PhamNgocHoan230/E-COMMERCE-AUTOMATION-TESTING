@@ -1,0 +1,36 @@
+21:15:10.535 [main] INFO  pageObjects.ShoppingCartPage - Thành công: Đã lấy được thuộc tính [value] từ [Hàng 1 Cột 4] là: '2'
+21:15:10.589 [main] INFO  pageObjects.ShoppingCartPage - Thành công: Đã lấy được text từ [Hàng 1 Cột 5] là: '$100.00'
+21:15:10.634 [main] INFO  pageObjects.ShoppingCartPage - Thành công: Đã lấy được text từ [Hàng 1 Cột 6] là: '$200.00'
+21:15:11.142 [main] INFO  pageObjects.ShoppingCartPage - Thành công: Đã click vào [Nút Checkout]
+21:15:11.727 [main] INFO  pageObjects.CheckoutPage - Kiểm tra trạng thái hiển thị của [I want to use an existing address (Billing)]: Đang được chọn.true
+21:15:11.787 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Địa chỉ đã tồn tại (Billing)] là: 'Ngoc Hoan, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        nguyen linh, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        nguyen linh, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        nguyen linh, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        nguyen linh, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        Fredrick Johnson, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        Rosendo MacGyver, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam'
+21:15:12.354 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [I want to use a new address (Billing)]
+21:15:12.532 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị 'Dann' vào [First Name (Billing)]
+21:15:12.702 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị 'Mitchell' vào [Last Name (Billing)]
+21:15:12.834 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị '' vào [Company (Billing)]
+21:15:13.026 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị 'Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam' vào [Address 1 (Billing)]
+21:15:13.164 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị '' vào [Address 2 (Billing)]
+21:15:13.325 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị 'Hà Nội' vào [City (Billing)]
+21:15:13.455 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị '' vào [Post Code (Billing)]
+21:15:13.488 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã tìm thấy [[ChromeDriver: chrome on windows (4bce29d1033735ff3088e82764a4788a)] -> xpath: //select[@id='input-payment-country']]
+21:15:13.716 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã tìm thấy [[ChromeDriver: chrome on windows (4bce29d1033735ff3088e82764a4788a)] -> xpath: //select[@id='input-payment-zone']]
+21:15:13.963 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Nút continue (Billing)]
+21:15:14.535 [main] INFO  pageObjects.CheckoutPage - Kiểm tra trạng thái hiển thị của [I want to use an existing address (Delivery Detail)]: Đang được chọn.true
+21:15:14.592 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Địa chỉ đã tồn tại (Delivery Detail)] là: 'Ngoc Hoan, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        nguyen linh, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        nguyen linh, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        nguyen linh, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        nguyen linh, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        Fredrick Johnson, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        Rosendo MacGyver, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam
+                        Dann Mitchell, Minh Khai - Bắc Từ Liêm - Hà Nội - Việt Nam, Hà Nội, Ha Noi, Viet Nam'
+21:15:14.731 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Nút continue (Delivery Detail)]
+21:15:15.293 [main] INFO  pageObjects.CheckoutPage - Kiểm tra trạng thái hiển thị của [I want to use an existing address (Delivery Method)]: Đang được chọn.true
+21:15:15.413 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Nút continue (Delivery Method)]
+21:15:15.977 [main] INFO  pageObjects.CheckoutPage - Kiểm tra trạng thái hiển thị của [Cash On Delivery (Payment Method)]: Đang được chọn.true

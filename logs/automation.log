@@ -1,0 +1,34 @@
+00:05:20.903 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Cảnh báo trường First Name] là: 'First Name must be between 1 and 32 characters!'
+00:05:20.976 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Cảnh báo trường Last Name] là: 'Last Name must be between 1 and 32 characters!'
+00:05:21.033 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Cảnh báo trường Address 1] là: 'Address 1 must be between 3 and 128 characters!'
+00:05:21.090 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Cảnh báo trường City] là: 'City must be between 2 and 128 characters!'
+00:05:21.150 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Cảnh báo trường Post Code] là: 'Postcode must be between 2 and 10 characters!'
+00:05:21.208 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Cảnh báo trường Region / State] là: 'Please select a region / state!'
+00:05:21.208 [main] INFO  testCases.checkout.CheckoutNegativeTest -  ***** Kết thúc TC_CO_009_Checkout_BillingMandatoryValidation ***** 
+00:21:46.935 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml"
+00:21:47.239 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml
+
+00:21:50.396 [main] INFO  testCases.checkout.CheckoutNegativeTest -  ***** Bắt đầu TC_CO_001_Checkout_EmptyCartRestriction ***** 
+00:22:03.890 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml"
+00:22:04.275 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml
+
+00:22:07.920 [main] INFO  testCases.checkout.CheckoutUITest -  ***** Bắt đầu TC_CO_008_Checkout_BillingPlaceholderCheck ***** 
+00:22:08.135 [main] INFO  pageObjects.HomePage - Thành công: Đã nhập giá trị 'iMac' vào [Ô tìm kiếm]
+00:22:08.913 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Nút tìm kiếm]
+00:22:09.056 [main] INFO  pageObjects.SearchPage - Thành công: Đã click vào [Nút thêm vào giỏ hàng]
+00:22:10.339 [main] INFO  pageObjects.SearchPage - Thành công: Đã click vào [Link trang Shopping Cart]
+00:22:10.962 [main] INFO  pageObjects.ShoppingCartPage - Thành công: Đã click vào [Nút Checkout]
+00:22:11.677 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị 'phamngochoan@gmail.com' vào [Trường Email đăng nhập]
+00:22:11.842 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị 'test@123' vào [Trường Password đăng nhập]
+00:22:11.975 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Nút Login]
+00:22:13.181 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Thêm mới địa chỉ]
+00:22:13.235 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được thuộc tính [placeholder] từ [Trường First Name] là: 'First Name'
+00:22:13.287 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được thuộc tính [placeholder] từ [Trường Last Name] là: 'Last Name'
+00:22:13.335 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được thuộc tính [placeholder] từ [Trường Company] là: 'Company'
+00:22:13.382 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được thuộc tính [placeholder] từ [Trường Address 1] là: 'Address 1'
+00:22:13.431 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được thuộc tính [placeholder] từ [Trường Address 2] là: 'Address 2'
+00:22:13.482 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được thuộc tính [placeholder] từ [Trường City] là: 'City'
+00:22:13.547 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được thuộc tính [placeholder] từ [Trường Postcode] là: 'Post Code'
+00:22:13.547 [main] INFO  testCases.checkout.CheckoutUITest -  ***** Kết thúc TC_CO_008_Checkout_BillingPlaceholderCheck ***** 

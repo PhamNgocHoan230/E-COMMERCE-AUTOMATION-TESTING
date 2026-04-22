@@ -1,0 +1,44 @@
+21:15:16.104 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Agree Terms And Conditions]
+21:15:16.239 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Nút Continue (Payment Method)]
+21:15:16.789 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã tìm thấy 5
+21:15:16.808 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã tìm thấy 1
+21:15:16.873 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Hàng 1 Cột 1] là: 'iMac'
+21:15:16.934 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Hàng 1 Cột 2] là: 'Product 14'
+21:15:16.993 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Hàng 1 Cột 3] là: '2'
+21:15:17.071 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Hàng 1 Cột 4] là: '$100.00'
+21:15:17.139 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Hàng 1 Cột 5] là: '$200.00'
+21:15:17.195 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Sub-Total] là: '$200.00'
+21:15:17.247 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Flat Shipping Rate] là: '$5.00'
+21:15:17.294 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã lấy được text từ [Total] là: '$205.00'
+21:15:17.431 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Nút Confirm Order sau khi đóng Alert]
+21:15:22.066 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã đóng cảnh báo trong trang checkout
+21:15:22.246 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Nút Confirm Order sau khi đóng Alert]
+21:15:22.833 [main] INFO  pageObjects.OrderSuccessPage - Kiểm tra trạng thái hiển thị của [Đặt hàng thành công]: Đang hiển thị.true
+21:15:22.833 [main] INFO  testCases.checkout.CheckoutPositiveTest -  ***** Kết thúc TC_CO_006_Checkout_RegUser_NewBillingMandatory ***** 
+23:34:03.027 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml"
+23:34:03.311 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml
+
+23:34:31.663 [main] INFO  testCases.checkout.CheckoutNegativeTest -  ***** Bắt đầu TC_CO_001_Checkout_EmptyCartRestriction ***** 
+23:34:32.271 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Nút Checkout]
+23:34:32.327 [main] INFO  pageObjects.ShoppingCartPage - Kiểm tra trạng thái hiển thị của [Thông báo giỏ hàng trống]: Đang hiển thị.true
+23:34:32.332 [main] INFO  testCases.checkout.CheckoutNegativeTest -  ***** Kết thúc TC_CO_001_Checkout_EmptyCartRestriction ***** 
+00:05:09.580 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml"
+00:05:09.933 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\automationtest\Project-Opencart-master\hybrid-framework\master.xml
+
+00:05:13.665 [main] INFO  testCases.checkout.CheckoutNegativeTest -  ***** Bắt đầu TC_CO_001_Checkout_EmptyCartRestriction ***** 
+00:05:14.170 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Nút Checkout]
+00:05:14.222 [main] INFO  pageObjects.ShoppingCartPage - Kiểm tra trạng thái hiển thị của [Thông báo giỏ hàng trống]: Đang hiển thị.true
+00:05:14.224 [main] INFO  testCases.checkout.CheckoutNegativeTest -  ***** Kết thúc TC_CO_001_Checkout_EmptyCartRestriction ***** 
+00:05:15.111 [main] INFO  testCases.checkout.CheckoutNegativeTest -  ***** Bắt đầu TC_CO_009_Checkout_BillingMandatoryValidation ***** 
+00:05:15.252 [main] INFO  pageObjects.HomePage - Thành công: Đã nhập giá trị 'iMac' vào [Ô tìm kiếm]
+00:05:15.903 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Nút tìm kiếm]
+00:05:16.009 [main] INFO  pageObjects.SearchPage - Thành công: Đã click vào [Nút thêm vào giỏ hàng]
+00:05:17.296 [main] INFO  pageObjects.SearchPage - Thành công: Đã click vào [Link trang Shopping Cart]
+00:05:17.962 [main] INFO  pageObjects.ShoppingCartPage - Thành công: Đã click vào [Nút Checkout]
+00:05:18.647 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị 'phamngochoan@gmail.com' vào [Trường Email đăng nhập]
+00:05:18.840 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã nhập giá trị 'test@123' vào [Trường Password đăng nhập]
+00:05:18.980 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Nút Login]
+00:05:20.171 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Thêm mới địa chỉ]
+00:05:20.317 [main] INFO  pageObjects.CheckoutPage - Thành công: Đã click vào [Nút continue (Billing)]

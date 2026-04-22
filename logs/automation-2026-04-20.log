@@ -1,0 +1,39 @@
+21:04:41.301 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'xsq5rp4h' vào [Ô ConfirmPassword]
+21:04:41.429 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã click vào [Lựa chọn Yes trong NewsLetter]
+21:04:41.556 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã click vào [Ô check Privacy Policy]
+21:04:41.926 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã click vào [Nút Continue]
+21:04:42.039 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã lấy được text từ [Cảnh báo định dạng ô Telephone] là: 'Telephone must be between 3 and 32 characters!'
+21:04:42.039 [main] INFO  testCases.register.RegisterValidationTest - ***** Kết thúc TC_RF_011_verifyWarningForInvalidPhoneNumber *****
+21:04:42.938 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [My Account]
+21:04:43.394 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Register]
+21:04:43.395 [main] INFO  testCases.register.RegisterValidationTest - ***** Bắt đầu TC_RF_011_verifyWarningForInvalidPhoneNumber *****
+21:04:43.540 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'Lupe' vào [Ô First Name]
+21:04:43.690 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'Langosh' vào [Ô Last Name]
+21:04:43.853 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'shaunda.zemlak@gmail.com' vào [Ô Email]
+21:04:43.996 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị '0987abc123' vào [Ô Telephone]
+21:04:44.157 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'v6pfnmef' vào [Ô Password]
+21:04:44.288 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'v6pfnmef' vào [Ô ConfirmPassword]
+21:04:44.399 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã click vào [Lựa chọn Yes trong NewsLetter]
+21:04:44.508 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã click vào [Ô check Privacy Policy]
+21:04:47.035 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã click vào [Nút Continue]
+21:04:48.115 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [My Account]
+21:04:48.591 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Register]
+21:04:48.593 [main] INFO  testCases.register.RegisterValidationTest - ***** Bắt đầu TC_RF_011_verifyWarningForInvalidPhoneNumber *****
+21:04:48.739 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'Zelda' vào [Ô First Name]
+21:04:48.891 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'Herzog' vào [Ô Last Name]
+21:04:49.070 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'landon.littel@gmail.com' vào [Ô Email]
+21:04:49.204 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị '' vào [Ô Telephone]
+21:04:49.346 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'j5rjxiljc' vào [Ô Password]
+21:04:49.492 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'j5rjxiljc' vào [Ô ConfirmPassword]
+21:04:49.621 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã click vào [Lựa chọn Yes trong NewsLetter]
+21:04:49.754 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã click vào [Ô check Privacy Policy]
+21:04:50.127 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã click vào [Nút Continue]
+21:04:50.223 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã lấy được text từ [Cảnh báo định dạng ô Telephone] là: 'Telephone must be between 3 and 32 characters!'
+21:04:50.223 [main] INFO  testCases.register.RegisterValidationTest - ***** Kết thúc TC_RF_011_verifyWarningForInvalidPhoneNumber *****
+21:04:51.086 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [My Account]
+21:04:51.513 [main] INFO  pageObjects.HomePage - Thành công: Đã click vào [Register]
+21:04:51.515 [main] INFO  testCases.register.RegisterValidationTest - ***** Bắt đầu TC_RF_011_verifyWarningForInvalidPhoneNumber *****
+21:04:51.661 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'Lynn' vào [Ô First Name]
+21:04:51.808 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'Pfeffer' vào [Ô Last Name]
+21:04:51.961 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị 'casey.schulist@gmail.com' vào [Ô Email]
+21:04:52.106 [main] INFO  pageObjects.AccountRegistrationPage - Thành công: Đã nhập giá trị '@#$%^&*' vào [Ô Telephone]
